@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://getobrio.com/sitemap-index.xml
